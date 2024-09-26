@@ -1,1 +1,3 @@
-欢迎访问 Gitako-Chinese 的 Wiki
+欢迎访问 Gitako 维基百科！
+
+查看右侧的分类 ->
